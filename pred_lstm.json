@@ -1,0 +1,15 @@
+[
+  {
+    "timestamp": "2024-01-01T00:02:00",
+    "detector": "lstm",
+    "score": 5.379910076569712,
+    "start": "2024-01-01T00:02:00",
+    "end": "2024-01-01T00:02:24",
+    "context_start": "2024-01-01T00:01:50",
+    "context_end": "2024-01-01T00:02:24",
+    "top_channels": [
+      "actuation",
+      "current"
+    ]
+  }
+]
